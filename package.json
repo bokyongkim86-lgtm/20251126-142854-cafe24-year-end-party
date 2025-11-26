@@ -1,0 +1,15 @@
+{
+  "name": "cafe24-year-end-party",
+  "version": "1.0.0",
+  "description": "Cafe24 호스팅플랫폼팀 2025 망년회 공지 페이지",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
